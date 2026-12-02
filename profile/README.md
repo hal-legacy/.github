@@ -1,5 +1,3 @@
-<img src="https://avatars.githubusercontent.com/u/364073794?s=192" align="right" width="96" alt="HAL Legacy logo">
-
 # HAL Legacy
 
 Earlier projects, tools, and experiments around [HAL](https://hal.github.io), the management
